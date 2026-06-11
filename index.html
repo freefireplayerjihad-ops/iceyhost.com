@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ICEYHOST | Premium Hosting</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#05050a;
+color:white;
+overflow-x:hidden;
+}
+
+/* Background */
+
+.bg{
+position:fixed;
+width:100%;
+height:100%;
+top:0;
+left:0;
+z-index:-2;
+background:
+radial-gradient(circle at 20% 20%, rgba(138,43,226,.25), transparent 25%),
+radial-gradient(circle at 80% 30%, rgba(0,191,255,.15), transparent 25%),
+radial-gradient(circle at 50% 80%, rgba(255,0,255,.15), transparent 35%);
+}
+
+.stars{
+position:fixed;
+width:100%;
+height:100%;
+top:0;
+left:0;
+z-index:-1;
+}
+
+.star{
+position:absolute;
+width:3px;
+height:3px;
+background:white;
+border-radius:50%;
+animation:twinkle 4s infinite;
+}
+
+@keyframes twinkle{
+0%,100%{opacity:.2;}
+50%{opacity:1;}
+}
+
+/* Navbar */
+
+nav{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+padding:18px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(255,255,255,.05);
+backdrop-filter:blur(15px);
+border-bottom:1px solid rgba(255,255,255,.1);
+z-index:999;
+}
+
+.logo{
+font-size:2rem;
+font-weight:800;
+color:#9b5cff;
+}
+
+.menu-btn{
+font-size:28px;
+cursor:pointer;
+}
+
+/* Hero */
+
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero h1{
+font-size:4rem;
+font-weight:800;
+line-height:1.1;
+}
+
+.hero span{
+color:#9b5cff;
+text-shadow:0 0 25px #9b5cff;
+}
+
+.hero p{
+margin-top:20px;
+font-size:1.2rem;
+opacity:.8;
+}
+
+.btn{
+display:inline-block;
+margin-top:30px;
+padding:15px 40px;
+border-radius:50px;
+text-decoration:none;
+background:linear-gradient(45deg,#7c3aed,#9333ea);
+color:white;
+font-weight:600;
+box-shadow:0 0 30px rgba(147,51,234,.5);
+transition:.3s;
+}
+
+.btn:hover{
+transform:translateY(-5px);
+}
+
+/* Features */
+
+.section{
+padding:100px 8%;
+}
+
+.title{
+text-align:center;
+font-size:3rem;
+margin-bottom:50px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:rgba(255,255,255,.05);
+backdrop-filter:blur(15px);
+padding:30px;
+border-radius:20px;
+border:1px solid rgba(255,255,255,.08);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 35px rgba(147,51,234,.4);
+}
+
+.card h3{
+color:#9b5cff;
+margin-bottom:10px;
+}
+
+/* Stats */
+
+.stats{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+}
+
+.stat{
+background:rgba(255,255,255,.05);
+padding:30px;
+border-radius:20px;
+text-align:center;
+}
+
+.stat h2{
+font-size:3rem;
+color:#9b5cff;
+}
+
+/* Tray */
+
+.tray{
+position:fixed;
+right:-340px;
+top:0;
+width:320px;
+height:100%;
+background:#0d0d15;
+backdrop-filter:blur(20px);
+border-left:1px solid rgba(255,255,255,.1);
+transition:.4s;
+z-index:1000;
+overflow-y:auto;
+}
+
+.tray-header{
+padding:25px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+font-size:22px;
+color:#9b5cff;
+}
+
+.close{
+cursor:pointer;
+font-size:26px;
+}
+
+.tray a{
+display:block;
+padding:18px 25px;
+color:white;
+text-decoration:none;
+border-bottom:1px solid rgba(255,255,255,.05);
+transition:.3s;
+}
+
+.tray a:hover{
+background:#9b5cff;
+padding-left:35px;
+}
+
+/* Footer */
+
+footer{
+padding:40px;
+text-align:center;
+border-top:1px solid rgba(255,255,255,.1);
+background:rgba(255,255,255,.03);
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:2.5rem;
+}
+
+.title{
+font-size:2rem;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<div class="bg"></div>
+
+<div class="stars">
+<div class="star" style="top:10%;left:20%"></div>
+<div class="star" style="top:30%;left:70%"></div>
+<div class="star" style="top:80%;left:40%"></div>
+<div class="star" style="top:60%;left:90%"></div>
+<div class="star" style="top:20%;left:85%"></div>
+<div class="star" style="top:70%;left:15%"></div>
+<div class="star" style="top:50%;left:50%"></div>
+</div>
+
+<nav>
+<div class="logo">ICEYHOST</div>
+<div class="menu-btn" onclick="openTray()">☰</div>
+</nav>
+
+<section class="hero">
+
+<div>
+
+<h1>
+🚀 Premium <span>Hosting</span><br>
+For Everyone
+</h1>
+
+<p>
+Minecraft Hosting • VPS Hosting • DDoS Protection • 24/7 Support
+</p>
+
+<a href="#" class="btn" onclick="openTray()">
+Get Started
+</a>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2 class="title">⚡ Why ICEYHOST?</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>🚀 High Performance</h3>
+<p>Powerful CPUs and NVMe SSDs for maximum speed.</p>
+</div>
+
+<div class="card">
+<h3>🛡 DDoS Protection</h3>
+<p>Advanced protection keeps your services online.</p>
+</div>
+
+<div class="card">
+<h3>⚙ Instant Setup</h3>
+<p>Your hosting is deployed within seconds.</p>
+</div>
+
+<div class="card">
+<h3>🌍 Global Network</h3>
+<p>Low latency and worldwide connectivity.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2 class="title">📊 Network Stats</h2>
+
+<div class="stats">
+
+<div class="stat">
+<h2>99.99%</h2>
+<p>Uptime</p>
+</div>
+
+<div class="stat">
+<h2>24/7</h2>
+<p>Support</p>
+</div>
+
+<div class="stat">
+<h2>500+</h2>
+<p>Servers</p>
+</div>
+
+<div class="stat">
+<h2>10K+</h2>
+<p>Users</p>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<h2>ICEYHOST 🚀</h2>
+<p>Premium Minecraft & VPS Hosting Solutions</p>
+<br>
+<p>© 2026 ICEYHOST. All Rights Reserved.</p>
+
+</footer>
+
+<!-- Side Tray -->
+
+<div id="tray" class="tray">
+
+<div class="tray-header">
+<span>ICEYHOST</span>
+<span class="close" onclick="closeTray()">✖</span>
+</div>
+
+<a href="minecraft.html" target="_blank">🎮 Minecraft Hosting</a>
+<a href="vps.html" target="_blank">💻 VPS Hosting</a>
+<a href="webhosting.html" target="_blank">🌐 Web Hosting</a>
+<a href="serverstatus.html"target="_blank">📊 Server Status</a>
+<a href="support.html"target="_blank">🎫 Support Center</a>
+<a href="discordsupport.html"target="_blank">💬 Discord Support</a>
+<a href="knowledge.html"target="_blank">📖 Knowledge Base</a>
+<a href="features.html"target="_blank">⚡ Features</a>
+<a href="about.html"target="_blank">👑 About Us</a>
+<a href="contact.html"target="_blank">📞 Contact</a>
+
+</div>
+
+<script>
+
+function openTray(){
+document.getElementById("tray").style.right="0";
+}
+
+function closeTray(){
+document.getElementById("tray").style.right="-340px";
+}
+
+</script>
+
+</body>
+</html>
